@@ -1,0 +1,9 @@
+{
+  "name": "moto-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check home.js && node --check home-data.js && node --check server.js"
+  }
+}
